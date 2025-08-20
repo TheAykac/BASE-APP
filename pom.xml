@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.mazzot</groupId>
+    <artifactId>base-api</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>base-api</name>
+    <description>Backend service for a mobile app that tracks visa appointments and sends alerts for available slots.
+    </description>
+    <modules>
+        <module>base-api-parent</module>
+        <module>base-api-bom</module>
+        <module>base-api-app</module>
+        <module>base-api-data</module>
+        <module>base-api-service</module>
+        <module>base-api-rest</module>
+    </modules>
+</project>
